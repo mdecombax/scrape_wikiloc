@@ -1,0 +1,256 @@
+{
+  "text-multilingual-embedding-002": {
+    "aligned": {
+      "balade facile en famille le long de la mer ↔ easy family walk along the sea": 0.875,
+      "sentier ombragé, idéal en plein été ↔ shaded trail, ideal in the middle of summer": 0.8592,
+      "ascension exigeante avec un fort dénivelé ↔ demanding climb with a lot of elevation gain": 0.9302,
+      "belle vue panoramique au sommet ↔ hermosa vista panorámica en la cima": 0.9263,
+      "chemin boueux après la pluie ↔ sendero lodoso después de la lluvia": 0.8809,
+      "randonnée tranquille avec des enfants ↔ quiet hike with kids": 0.8541,
+      "montée raide dans la forêt de pins ↔ subida empinada por el bosque de pinos": 0.8657,
+      "cascade impressionnante au bout du sentier ↔ impressive waterfall at the end of the trail": 0.8396
+    },
+    "contrast": {
+      "balade facile en famille le long de la mer ↔ technical ridge scramble requiring climbing gear": 0.5608,
+      "sentier ombragé et frais ↔ trail fully exposed to the sun all day": 0.7203,
+      "boucle courte d'une heure ↔ three-day expedition with high-altitude camping": 0.526,
+      "chemin plat et accessible à tous ↔ very steep slope of loose scree": 0.6267,
+      "forêt humide et brumeuse ↔ arid desert landscape with cacti": 0.6819,
+      "belle vue panoramique au sommet ↔ ruta dentro de una cueva oscura y estrecha": 0.5598
+    },
+    "aligned_mean": 0.8789,
+    "contrast_mean": 0.6126,
+    "separation": 0.1193,
+    "embed_docs_seconds": 11.0,
+    "dims": 768,
+    "neighbors": {
+      "sentier ombragé pour échapper à la chaleur": [
+        {
+          "chunk_id": "101000552#0",
+          "score": 0.641951322555542,
+          "source": "description",
+          "head": "Cerro San Miguel (Desierto de los Leones) — Tianguillo, Mexico City, M"
+        },
+        {
+          "chunk_id": "122916216#1",
+          "score": 0.6407931447029114,
+          "source": "description",
+          "head": "Pico Norte - Homero MG Route — Los Remates, Nuevo León, Mexico"
+        },
+        {
+          "chunk_id": "104472982#0",
+          "score": 0.6396156549453735,
+          "source": "description",
+          "head": "La Higuera Hill, Mascuala Jalisco, Huentitán Canyon — La Estancia, Jal"
+        }
+      ],
+      "randonnée faisable avec des enfants": [
+        {
+          "chunk_id": "99762512#6",
+          "score": 0.643611490726471,
+          "source": "description",
+          "head": "Pico el Fraile - Nevado de Toluca — Raíces, México, Mexico"
+        },
+        {
+          "chunk_id": "50817109#0",
+          "score": 0.6359431743621826,
+          "source": "description",
+          "head": "Chapultepec - Cañada del Lobo — Parque Tangamanga I, San Luis Potosí, "
+        },
+        {
+          "chunk_id": "45498950#2",
+          "score": 0.6357234716415405,
+          "source": "comments",
+          "head": "Mota Grande #SoyBCM — Rinconada, Nuevo León, Mexico"
+        }
+      ],
+      "belle vue panoramique au sommet": [
+        {
+          "chunk_id": "141452095#1",
+          "score": 0.6437892317771912,
+          "source": "description",
+          "head": "UdeM Viewpoint / San Felipe / San Francisco Loop — Altavista, Nuevo Le"
+        },
+        {
+          "chunk_id": "213164742#0",
+          "score": 0.6315908432006836,
+          "source": "description",
+          "head": "Tetlalmanche Sunrise Ascent +11 km... — Rancho los Pollitos, Mexico Ci"
+        },
+        {
+          "chunk_id": "86719771#2",
+          "score": 0.6289991140365601,
+          "source": "description",
+          "head": "La Mota Chica | García — El Volcán, Nuevo León, Mexico"
+        }
+      ],
+      "cascade et baignade": [
+        {
+          "chunk_id": "97111084#2",
+          "score": 0.6507308483123779,
+          "source": "description",
+          "head": "Mexico. Oaxaca. Hierve el Agua — Roaguía, Oaxaca, Mexico"
+        },
+        {
+          "chunk_id": "180688163#0",
+          "score": 0.6276348233222961,
+          "source": "description",
+          "head": " 'El Salto' Waterfall, La Ciénega de González, Santiago. — Ciénega de "
+        },
+        {
+          "chunk_id": "38203939#0",
+          "score": 0.621982216835022,
+          "source": "description",
+          "head": "El Sauce Trail and Waterfall — San Juan Cosalá, Jalisco, Mexico"
+        }
+      ],
+      "chemin boueux ou glissant par temps de pluie": [
+        {
+          "chunk_id": "16795959#0",
+          "score": 0.6365926265716553,
+          "source": "description",
+          "head": "DDV Layout Route Temp. (Mar 15, 2017) — Ejido 6 de Abril, Sonora, Mexi"
+        },
+        {
+          "chunk_id": "92356613#8",
+          "score": 0.6279712915420532,
+          "source": "description",
+          "head": "Paso del Caballero - Santa Catarina, N.L. — Casa Blanca, Nuevo León, M"
+        },
+        {
+          "chunk_id": "104472982#0",
+          "score": 0.6279627680778503,
+          "source": "description",
+          "head": "La Higuera Hill, Mascuala Jalisco, Huentitán Canyon — La Estancia, Jal"
+        }
+      ]
+    }
+  },
+  "gemini-embedding-001": {
+    "aligned": {
+      "balade facile en famille le long de la mer ↔ easy family walk along the sea": 0.9731,
+      "sentier ombragé, idéal en plein été ↔ shaded trail, ideal in the middle of summer": 0.9629,
+      "ascension exigeante avec un fort dénivelé ↔ demanding climb with a lot of elevation gain": 0.9544,
+      "belle vue panoramique au sommet ↔ hermosa vista panorámica en la cima": 0.9596,
+      "chemin boueux après la pluie ↔ sendero lodoso después de la lluvia": 0.9591,
+      "randonnée tranquille avec des enfants ↔ quiet hike with kids": 0.9409,
+      "montée raide dans la forêt de pins ↔ subida empinada por el bosque de pinos": 0.9636,
+      "cascade impressionnante au bout du sentier ↔ impressive waterfall at the end of the trail": 0.9399
+    },
+    "contrast": {
+      "balade facile en famille le long de la mer ↔ technical ridge scramble requiring climbing gear": 0.7227,
+      "sentier ombragé et frais ↔ trail fully exposed to the sun all day": 0.8013,
+      "boucle courte d'une heure ↔ three-day expedition with high-altitude camping": 0.7382,
+      "chemin plat et accessible à tous ↔ very steep slope of loose scree": 0.7457,
+      "forêt humide et brumeuse ↔ arid desert landscape with cacti": 0.7239,
+      "belle vue panoramique au sommet ↔ ruta dentro de una cueva oscura y estrecha": 0.7158
+    },
+    "aligned_mean": 0.9567,
+    "contrast_mean": 0.7412,
+    "separation": 0.1386,
+    "embed_docs_seconds": 125.9,
+    "dims": 3072,
+    "neighbors": {
+      "sentier ombragé pour échapper à la chaleur": [
+        {
+          "chunk_id": "122916216#1",
+          "score": 0.7037382125854492,
+          "source": "description",
+          "head": "Pico Norte - Homero MG Route — Los Remates, Nuevo León, Mexico"
+        },
+        {
+          "chunk_id": "141452095#1",
+          "score": 0.6899455785751343,
+          "source": "description",
+          "head": "UdeM Viewpoint / San Felipe / San Francisco Loop — Altavista, Nuevo Le"
+        },
+        {
+          "chunk_id": "56381163#0",
+          "score": 0.6878744959831238,
+          "source": "description",
+          "head": "Hot River Trail — Las Tinajitas [Balneario], Jalisco, Mexico"
+        }
+      ],
+      "randonnée faisable avec des enfants": [
+        {
+          "chunk_id": "38203939#0",
+          "score": 0.6747153997421265,
+          "source": "description",
+          "head": "El Sauce Trail and Waterfall — San Juan Cosalá, Jalisco, Mexico"
+        },
+        {
+          "chunk_id": "83620702#0",
+          "score": 0.6681045293807983,
+          "source": "description",
+          "head": "Ajusco, Marquis' Cross and Eagle Peak — Rancho Ojo de Agua, Mexico Cit"
+        },
+        {
+          "chunk_id": "50817109#0",
+          "score": 0.6676899194717407,
+          "source": "description",
+          "head": "Chapultepec - Cañada del Lobo — Parque Tangamanga I, San Luis Potosí, "
+        }
+      ],
+      "belle vue panoramique au sommet": [
+        {
+          "chunk_id": "141452095#1",
+          "score": 0.6900386810302734,
+          "source": "description",
+          "head": "UdeM Viewpoint / San Felipe / San Francisco Loop — Altavista, Nuevo Le"
+        },
+        {
+          "chunk_id": "53431960#1",
+          "score": 0.6896959543228149,
+          "source": "description",
+          "head": "Cerro del Potosí, SLP — Parque Tangamanga I, San Luis Potosí, Mexico"
+        },
+        {
+          "chunk_id": "197115158#0",
+          "score": 0.6811621785163879,
+          "source": "description",
+          "head": "Cerro del Topochico - XXII Fellowship — Balcones de Anáhuac, Nuevo Leó"
+        }
+      ],
+      "cascade et baignade": [
+        {
+          "chunk_id": "97111084#2",
+          "score": 0.6717753410339355,
+          "source": "description",
+          "head": "Mexico. Oaxaca. Hierve el Agua — Roaguía, Oaxaca, Mexico"
+        },
+        {
+          "chunk_id": "229682314#0",
+          "score": 0.6454148292541504,
+          "source": "description",
+          "head": "Hacienda Marquez Pools — Chachayoquila, Puebla, Mexico"
+        },
+        {
+          "chunk_id": "154187493#0",
+          "score": 0.6447929739952087,
+          "source": "description",
+          "head": "Mismaloya Waterfalls via Las Juntas y Los Veranos — Cerro Verde, Jalis"
+        }
+      ],
+      "chemin boueux ou glissant par temps de pluie": [
+        {
+          "chunk_id": "181760102#0",
+          "score": 0.679885745048523,
+          "source": "description",
+          "head": "Cerro Santa Rita, Sierra Tepotzotlán From San Mateo Xoloc — Colonia Gu"
+        },
+        {
+          "chunk_id": "154867744#0",
+          "score": 0.666200578212738,
+          "source": "description",
+          "head": "Coatepec-Llanillo Redondo — Coatepec, Veracruz, Mexico"
+        },
+        {
+          "chunk_id": "77894021#2",
+          "score": 0.6605758666992188,
+          "source": "comments",
+          "head": "Mud Waterfall — Los Nogales, Nuevo León, Mexico"
+        }
+      ]
+    }
+  }
+}

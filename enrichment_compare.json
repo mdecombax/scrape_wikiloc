@@ -1,0 +1,1172 @@
+[
+  {
+    "id": 52106018,
+    "name": "Pico del Agua, Cerro de las Mitras #soyBCM",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Pico del Agua",
+            "Cerro de las Mitras",
+            "crête",
+            "soleil",
+            "épines",
+            "orientation",
+            "boucle"
+          ],
+          "summary_fr": "Randonnée difficile d'orientation sur 3 sections, majoritairement exposée au soleil, nécessitant de l'expérience et une bonne condition physique."
+        },
+        "in_tokens": 1095,
+        "out_tokens": 136,
+        "latency_s": 2.76
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 89441346,
+    "name": "Pico Alfa - 4 Crosses - Cerro de las Mitras",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Pico Alfa",
+            "Pico Apache",
+            "Cerro de las Mitras",
+            "4 Croix",
+            "Dinastía",
+            "dénivelé",
+            "raidillon",
+            "exposition soleil"
+          ],
+          "summary_fr": "Randonnée difficile sur le Cerro de las Mitras, empruntant la route des Quatre Croix au départ de Dinastía, avec un dénivelé de 1150 m sur 4,1 km, des pentes raides et une exposition solaire élevée. Recommandée en automne ou hiver."
+        },
+        "in_tokens": 1102,
+        "out_tokens": 181,
+        "latency_s": 2.73
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 85359312,
+    "name": "El Coahuilón | Sierra de Arteaga",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "forêt",
+            "prairie"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": true,
+          "water_available": false,
+          "best_seasons": [
+            "été",
+            "automne"
+          ],
+          "keywords": [
+            "El Coahuilón",
+            "Sierra de Arteaga",
+            "altitude",
+            "sentier",
+            "fleurs sauvages",
+            "panorama",
+            "facile",
+            "débutant"
+          ],
+          "summary_fr": "Randonnée facile mais en altitude dans la Sierra de Arteaga, offrant des vues panoramiques à 360° depuis le sommet et traversant prairies fleuries et forêts de conifères. Idéal pour les débutants, particulièrement beau en été et automne."
+        },
+        "in_tokens": 1167,
+        "out_tokens": 178,
+        "latency_s": 2.51
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 115876327,
+    "name": "Nevado de Toluca Volcano Mexico Eagle Peak Sun and Moon Lagoons",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "volcan",
+            "montagne",
+            "lac"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne"
+          ],
+          "keywords": [
+            "Nevado de Toluca",
+            "volcan",
+            "Mexique",
+            "randonnée",
+            "Pico del Águila",
+            "lagon",
+            "crête",
+            "alpinisme"
+          ],
+          "summary_fr": "Ascension du volcan Nevado de Toluca au Mexique, incluant la visite des lagons du Soleil et de la Lune, avec un dénivelé modéré et des paysages de haute montagne. Attention : terrain volcanique et conditions météo variables."
+        },
+        "in_tokens": 1113,
+        "out_tokens": 177,
+        "latency_s": 2.48
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 69074524,
+    "name": "La Batea | NL",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "forêt"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "entraînement",
+            "forêt enchantée",
+            "corona de san pedro",
+            "La Batea",
+            "point de vue",
+            "pique-nique",
+            "dénivelé",
+            "sentier bien balisé"
+          ],
+          "summary_fr": "Randonnée d'entraînement dans la forêt de chênes, avec une montée raide en zigzag menant à La Batea, un creux d'altitude offrant une vue panoramique sur la vallée de Santiago."
+        },
+        "in_tokens": 1192,
+        "out_tokens": 165,
+        "latency_s": 2.62
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 119543895,
+    "name": "Nevado de Colima Volcano, Jalisco - The Tube Trail, 3,640m ASL",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "volcan",
+            "forêt"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Nevado de Colima",
+            "volcan",
+            "randonnée",
+            "altitude",
+            "refuge",
+            "tube trail",
+            "Jalisco",
+            "Mexique"
+          ],
+          "summary_fr": "Randonnée sur le Nevado de Colima, un volcan culminant à 3640 mètres, en suivant le Tube Trail. L'ascension, réalisée sous des conditions météorologiques changeantes, s'est arrêtée à 3550 m à cause d'un orage de neige et d'éclairs."
+        },
+        "in_tokens": 1141,
+        "out_tokens": 188,
+        "latency_s": 3.04
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 142160077,
+    "name": "La Malinche",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "volcan"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne"
+          ],
+          "keywords": [
+            "volcan La Malinche",
+            "randonnée",
+            "altitude",
+            "roches instables",
+            "climat imprévisible",
+            "neige",
+            "brouillard",
+            "préparation physique"
+          ],
+          "summary_fr": "Excursion au volcan La Malinche, avec une ascension calme mais une descente rapide sous la pluie et le brouillard. Itinéraire difficile nécessitant une excellente préparation physique et mentale, avec un terrain rocheux instable près du sommet."
+        },
+        "in_tokens": 535,
+        "out_tokens": 181,
+        "latency_s": 2.8
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 108738134,
+    "name": "Cerro Viejo Jalisco Jaguarundi Trail Return via CFE Posts",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "forêt"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne"
+          ],
+          "keywords": [
+            "Cerro Viejo",
+            "Jaguarundi",
+            "Jalisco",
+            "randonnée",
+            "sommet",
+            "CFE",
+            "épave",
+            "forêt de chênes"
+          ],
+          "summary_fr": "Randonnée difficile sur la face nord du Cerro Viejo, empruntant la crête du sentier Jaguarundi jusqu'au sommet, puis descente par les poteaux CFE avec passage près d'une épave d'avion. Non balisée, déconseillée aux débutants."
+        },
+        "in_tokens": 1049,
+        "out_tokens": 177,
+        "latency_s": 2.68
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 115307633,
+    "name": "Huentitán Canyon: Winding Path, Abandoned Village, and Arcediano Bridge, Jalisco",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "canyon",
+            "rivière"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": true,
+          "best_seasons": [
+            "automne",
+            "hiver",
+            "printemps"
+          ],
+          "keywords": [
+            "Huentitán",
+            "canyon",
+            "chemin sinueux",
+            "village abandonné",
+            "pont Arcediano",
+            "Santiago",
+            "randonnée nocturne",
+            "entraînement"
+          ],
+          "summary_fr": "Randonnée nocturne dans le canyon de Huentitán, traversant un chemin sinueux, un village abandonné et le fleuve Santiago, jusqu'au pont Arcediano. Parcours modéré effectué en novembre, idéal pour l'entraînement."
+        },
+        "in_tokens": 835,
+        "out_tokens": 180,
+        "latency_s": 2.54
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 120687975,
+    "name": "Sierra de San Juan Cosalá - Chupinaya Ajijic Jalisco Circuit",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "lac"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Sierra de San Juan Cosalá",
+            "Chupinaya",
+            "Ajijic",
+            "Lac Chapala",
+            "randonnée",
+            "montagne",
+            "circuit",
+            "Jalisco"
+          ],
+          "summary_fr": "Circuit difficile dans la Sierra de San Juan Cosalá offrant une vue panoramique sur le lac Chapala. Le sentier est bien balisé mais comprend des sections risquées avec des éboulements."
+        },
+        "in_tokens": 797,
+        "out_tokens": 163,
+        "latency_s": 2.56
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 142167796,
+    "name": "La Malinche Volcano 'Matlalcueye' North Face Tlaxcala",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "forêt",
+            "volcan"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne"
+          ],
+          "keywords": [
+            "La Malinche",
+            "volcan",
+            "ascension",
+            "nord",
+            "Tlaxcala",
+            "randonnée",
+            "montagne",
+            "Mexique"
+          ],
+          "summary_fr": "Ascension du volcan La Malinche (Matlalcueye) par la face nord au Tlaxcala, Mexique. Randonnée difficile avec dénivelé important, conditions météo variables (grêle, brouillard) et nécessité d'expérience en navigation."
+        },
+        "in_tokens": 1025,
+        "out_tokens": 176,
+        "latency_s": 2.84
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 184897611,
+    "name": "San Lorenzo Canyon | Pink Circuit | Santa Rosa Tres Caminos",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "canyon",
+            "forêt"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": true,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "canyon",
+            "chênaies",
+            "clairières",
+            "sentier long",
+            "dénivelé",
+            "cours d'eau",
+            "faune",
+            "flore"
+          ],
+          "summary_fr": "Ce circuit de presque 16 km au cœur du Canyon de San Lorenzo explore des ravins, des chênaies et quatre clairières paisibles. Il offre des paysages verdoyants en été et dorés en automne, avec des points d'eau possibles, mais demande une bonne condition physique en raison de sa distance et de ses 1016 m de dénivelé."
+        },
+        "in_tokens": 1167,
+        "out_tokens": 196,
+        "latency_s": 2.69
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 105437307,
+    "name": "Nevado de Colima Volcano Jalisco Alseseca Canyon First Summit Attempt",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "volcan",
+            "canyon",
+            "forêt",
+            "rivière"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": true,
+          "best_seasons": [
+            "printemps",
+            "automne"
+          ],
+          "keywords": [
+            "Nevado de Colima",
+            "volcan",
+            "canyon Alseseca",
+            "Jalisco",
+            "tentative sommet",
+            "off-trail",
+            "randonnée",
+            "expédition"
+          ],
+          "summary_fr": "Tentative d'ascension du Nevado de Colima via le canyon Alseseca, avec des sections hors sentier, une rivière et une forêt dense. Cinq aventuriers ont commencé depuis Telcruz, mais un accident a ralenti la progression."
+        },
+        "in_tokens": 1133,
+        "out_tokens": 190,
+        "latency_s": 3.03
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 178890406,
+    "name": "El Diente",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "été",
+            "automne"
+          ],
+          "keywords": [
+            "El Diente",
+            "montagne",
+            "randonnée",
+            "technique",
+            "exposé",
+            "altitude",
+            "Colorado"
+          ],
+          "summary_fr": "Randonnée technique et exposée dans les montagnes du Colorado, au départ de la région de Telluride. Itinéraire nécessitant une bonne condition physique et de l'expérience en haute montagne."
+        },
+        "in_tokens": 302,
+        "out_tokens": 140,
+        "latency_s": 2.52
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 116425601,
+    "name": "Huentitán Canyon Mascuala Cerro de la Higuera Jalisco",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "canyon",
+            "montagne"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Huentitán",
+            "Mascuala",
+            "Cerro de la Higuera",
+            "Jalisco",
+            "canyon",
+            "montagne",
+            "randonnée",
+            "GPS"
+          ],
+          "summary_fr": "Randonnée difficile partant de Huentitán el Alto, descendant vers le pont Arcediano, traversant Mascuala, et montant au Cerro de la Higuera, déconseillée aux débutants."
+        },
+        "in_tokens": 797,
+        "out_tokens": 163,
+        "latency_s": 2.47
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 123975015,
+    "name": "Nevado de Colima Volcano Jalisco La Joya Devil's Cave Puerto Colimotes South Summit La Jota",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "volcan",
+            "montagne",
+            "canyon"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne"
+          ],
+          "keywords": [
+            "volcan",
+            "Nevado de Colima",
+            "Jalisco",
+            "La Joya",
+            "grotte du Diable",
+            "Puerto Colimotes",
+            "sommet Sud",
+            "La Jota"
+          ],
+          "summary_fr": "Randonnée difficile sur le volcan Nevado de Colima, passant par des canyons, des éboulis et une grotte, jusqu'au sommet Sud avec retour par La Jota. Itinéraire technique nécessitant une bonne condition physique et de l'expérience en montagne."
+        },
+        "in_tokens": 1116,
+        "out_tokens": 189,
+        "latency_s": 2.95
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 131125665,
+    "name": "Pico Viatores - Potrero Chico",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Pico Viatores",
+            "Potrero Chico",
+            "escalade",
+            "montagne",
+            "parc naturel",
+            "Multi-pitch",
+            "traditionnel",
+            "Monterrey"
+          ],
+          "summary_fr": "Randonnée difficile dans le parc Potrero Chico, un site mondialement reconnu pour l'escalade, avec des parois rocheuses et des vues imprenables. Accessible par une piste en terre, nécessite un véhicule surélevé et une bonne préparation."
+        },
+        "in_tokens": 1105,
+        "out_tokens": 174,
+        "latency_s": 2.86
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 209710921,
+    "name": "Pico UdeM | Pico Indio",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "canyon",
+            "forêt",
+            "désert",
+            "cascade"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "hiver"
+          ],
+          "keywords": [
+            "Pico Indio",
+            "Pico UdeM",
+            "raide",
+            "instable",
+            "canyon",
+            "chute",
+            "broussailles",
+            "urbain"
+          ],
+          "summary_fr": "Randonnée très difficile et raide (pente >26%) menant au sommet du Pico Indio, avec des vues spectaculaires et un canyon final impressionnant. Terrain instable et glissant déconseillé aux débutants."
+        },
+        "in_tokens": 1215,
+        "out_tokens": 177,
+        "latency_s": 3.1
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 66234410,
+    "name": "La Mota (Grande) | Rinconada NL",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "désert",
+            "forêt"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "désert",
+            "García",
+            "pente raide",
+            "entraînement",
+            "forêt relique",
+            "vues panoramiques"
+          ],
+          "summary_fr": "Randonnée difficile dans le désert de García offrant des pentes raides jusqu'à 36%, une forêt relique au sommet et des vues sur la Sierra Madre. Départ recommandé tôt le matin, éviter les fortes chaleurs."
+        },
+        "in_tokens": 1218,
+        "out_tokens": 173,
+        "latency_s": 2.66
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 131878629,
+    "name": "El Morro Peak - Sierra de la Marta",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "forêt"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne"
+          ],
+          "keywords": [
+            "El Morro Peak",
+            "Sierra de la Marta",
+            "Oyameles",
+            "Arteaga",
+            "Coahuila",
+            "Nuevo León",
+            "dénivelé 900m",
+            "altitude 3400m"
+          ],
+          "summary_fr": "Randonnée difficile de 18 km aller-retour avec 900 m de dénivelé positif au sommet El Morro Peak (3400 m) dans la Sierra de la Marta, principalement sur sentier large en terre avec une pente modérée avant le point de vue Rocío Aguilar, puis plus raide. Accès réglementé via La Moneda, frais d'entrée de 50 MXN."
+        },
+        "in_tokens": 1170,
+        "out_tokens": 215,
+        "latency_s": 3.24
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 132904636,
+    "name": "La Marta Peak - Sierra de la Marta",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "forêt"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "La Marta",
+            "Sierra de la Marta",
+            "randonnée",
+            "altitude",
+            "scree",
+            "Coahuila",
+            "Mexique",
+            "montagne"
+          ],
+          "summary_fr": "Randonnée difficile de 15 km avec 878 m de dénivelé, atteignant 3670 m d'altitude. Le sentier comporte une section dangereuse d'éboulis inclinés nécessitant l'usage des mains. Accès réglementé via La Moneda, frais de 50 MXN, réservation requise en semaine."
+        },
+        "in_tokens": 1163,
+        "out_tokens": 193,
+        "latency_s": 2.82
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 154926384,
+    "name": "Nevado de Colima Volcano: La Joya to Puerto Colimotes",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "volcan"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Nevado de Colima",
+            "volcan",
+            "sommet",
+            "mauvaise météo",
+            "vent",
+            "pluie",
+            "neige",
+            "température négative"
+          ],
+          "summary_fr": "Randonnée au Nevado de Colima en conditions météorologiques difficiles (pluie, grésil, vent fort, température de -4°C). L'ascension jusqu'au sommet sud a été réalisée avec une visibilité réduite à cause du brouillard, mais le retour s'est effectué sans encombre."
+        },
+        "in_tokens": 720,
+        "out_tokens": 193,
+        "latency_s": 2.88
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 99738921,
+    "name": "Lagunillas - Cerro del Obispo - La Estanzuela Jalisco",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "forêt",
+            "désert"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne"
+          ],
+          "keywords": [
+            "Jalisco",
+            "pèlerinage",
+            "Cerro del Obispo",
+            "sentier",
+            "forêt de chênes",
+            "terrain rocailleux",
+            "semi-aride"
+          ],
+          "summary_fr": "Cette randonnée relie Lagunillas à La Estanzuela en passant par le Cerro del Obispo, traversant des paysages semi-arides en contrebas et une forêt de chênes en altitude. Le sentier est généralement bien marqué mais certaines sections ne le sont pas, et le terrain est rocailleux avec du matériel meuble."
+        },
+        "in_tokens": 748,
+        "out_tokens": 197,
+        "latency_s": 2.93
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 108662477,
+    "name": "Cerro Viejo Jalisco via CFE Power Poles to San Miguel",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne"
+          ],
+          "keywords": [
+            "sommet",
+            "descente rapide",
+            "éboulement",
+            "sentier perdu",
+            "Jalisco",
+            "randonnée",
+            "CFE",
+            "San Miguel"
+          ],
+          "summary_fr": "Randonnée difficile sur la face nord du Cerro Viejo, avec descente rapide vers San Miguel. Attention aux glissements de terrain en saison des pluies et au risque de se perdre."
+        },
+        "in_tokens": 697,
+        "out_tokens": 148,
+        "latency_s": 2.61
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 128223357,
+    "name": "El Penitente | Diamond Route",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "forêt",
+            "désert",
+            "prairie"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "El Penitente",
+            "Diamond Route",
+            "Saltillo",
+            "Monterrey",
+            "altitude 3096m",
+            "forêt de pins",
+            "désert d'agaves",
+            "technique"
+          ],
+          "summary_fr": "Randonnée technique au départ d'El Diamante, alternant forêt de pins et paysage désertique d'agaves. Difficulté marquée par une pente raide dans le segment 3 et l'altitude (3096m)."
+        },
+        "in_tokens": 1227,
+        "out_tokens": 186,
+        "latency_s": 2.88
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 152881595,
+    "name": "Bosque de la Primavera Pinar de la Venta Arroyo El Carbón Jalisco",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "forêt",
+            "volcan",
+            "rivière"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne"
+          ],
+          "keywords": [
+            "forêt",
+            "volcan",
+            "grotte",
+            "géologie",
+            "randonnée",
+            "Jalisco",
+            "GPS",
+            "sécurité"
+          ],
+          "summary_fr": "Randonnée dans le Bosque de la Primavera, une forêt volcanique avec des formations géologiques remarquables le long du ruisseau El Carbón. Le parcours nécessite des compétences de navigation de base et une préparation adéquate."
+        },
+        "in_tokens": 1115,
+        "out_tokens": 165,
+        "latency_s": 2.66
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 156031725,
+    "name": "Chipinque Natural Reserve 21 kms | The 3 Mini Summits",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "forêt",
+            "montagne"
+          ],
+          "difficulty": "très difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Chipinque",
+            "trois sommets",
+            "randonnée",
+            "réserve naturelle",
+            "panorama",
+            "forêt de pins",
+            "dénivelé 1100m",
+            "21km"
+          ],
+          "summary_fr": "Randonnée de 21 km dans la réserve naturelle de Chipinque, avec 1100 m de dénivelé positif, traversant trois sommets (La Florida, El Pinal, Lobos) au sein de forêts de pins et de chênes, offrant des vues sur la ville de Monterrey."
+        },
+        "in_tokens": 1218,
+        "out_tokens": 193,
+        "latency_s": 3.34
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 201285392,
+    "name": "Tower 3 - La Primavera Forest",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "forêt",
+            "montagne"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "été",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "Tower 3",
+            "Cerro San Miguel",
+            "Bosque la Primavera",
+            "Jalisco",
+            "sentier",
+            "circuit",
+            "dénivelé",
+            "forêt protégée"
+          ],
+          "summary_fr": "Randonnée en boucle de 12,3 km dans le Bosque la Primavera, avec 480 m de dénivelé positif. Difficulté modérée (niveau 3/10, grade B-II), principalement en forêt ombragée, adaptée aux coureurs."
+        },
+        "in_tokens": 1112,
+        "out_tokens": 185,
+        "latency_s": 2.74
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 122204429,
+    "name": "Huentitán Canyon, La Higuera Hill, Mascuala, Jalisco",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "canyon",
+            "rivière"
+          ],
+          "difficulty": "difficile",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne"
+          ],
+          "keywords": [
+            "canyon",
+            "pont suspendu",
+            "abandonné",
+            "insécurité",
+            "voie royale",
+            "Jalisco",
+            "randonnée",
+            "montagne"
+          ],
+          "summary_fr": "La trace traverse le canyon Huentitán, emprunte l'ancienne route royale jusqu'au pont suspendu d'Arcediano, puis monte vers Cerro de la Higuera, avec un passage par des zones abandonnées et une insécurité signalée ; non recommandé pour les débutants."
+        },
+        "in_tokens": 919,
+        "out_tokens": 175,
+        "latency_s": 2.62
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  },
+  {
+    "id": 123460633,
+    "name": "La Popa | Circuit",
+    "models": {
+      "deepseek": {
+        "data": {
+          "landscape_types": [
+            "montagne",
+            "désert"
+          ],
+          "difficulty": "modéré",
+          "suitable_for_beginners": false,
+          "water_available": false,
+          "best_seasons": [
+            "printemps",
+            "automne",
+            "hiver"
+          ],
+          "keywords": [
+            "falaises",
+            "désert",
+            "palmiers",
+            "cactus",
+            "vue panoramique",
+            "forte pente",
+            "rochers coupants",
+            "chaleur"
+          ],
+          "summary_fr": "Circuit de randonnée dans le désert de Mina avec des vues spectaculaires sur des falaises de 350 m et une végétation désertique. Montée raide par un sentier peu marqué, nécessitant une bonne condition physique et un équipement adapté."
+        },
+        "in_tokens": 1230,
+        "out_tokens": 175,
+        "latency_s": 2.84
+      },
+      "gemini": {
+        "error": "Error code: 429 - [{'error': {'code': 429, 'message': 'Your prepayment credits are depleted. Please go to AI Studio at https://ai.studio/projects to manage your project and billing. Learn more at https://ai.google.dev/gemini-api/docs/billing#prepay. ', 'status': 'RESOURCE_EXHAUSTED'}}]"
+      }
+    }
+  }
+]

@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rando Explorer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    * { font-family: 'Inter', system-ui, sans-serif; }
+
+    .card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba(0,0,0,0.12); }
+
+    .score-bar { height: 3px; border-radius: 2px; background: #e2e8f0; overflow: hidden; }
+    .score-fill { height: 100%; border-radius: 2px; transition: width 0.5s ease; }
+
+    .chunk-wrap {
+      border-left: 2px solid #16a34a;
+      padding: 6px 10px;
+      background: #f0fdf4;
+      border-radius: 0 6px 6px 0;
+      max-height: 5.5rem;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+    .chunk-wrap.expanded { max-height: 9999px; }
+    .chunk-para {
+      font-size: 0.78rem;
+      line-height: 1.5;
+      color: #475569;
+      margin: 0;
+    }
+    .chunk-para + .chunk-para { margin-top: 6px; padding-top: 6px; border-top: 1px solid #d1fae5; }
+    mark { background: #fef08a; border-radius: 2px; padding: 0 2px; }
+
+    .diff-easy    { background: #dcfce7; color: #166534; }
+    .diff-moderate { background: #fef9c3; color: #854d0e; }
+    .diff-hard    { background: #ffedd5; color: #9a3412; }
+    .diff-very_hard { background: #fee2e2; color: #991b1b; }
+
+    .mode-btn { transition: all 0.15s; }
+    .mode-btn:hover { transform: translateY(-1px); }
+    .mode-btn.active { ring: 2px; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .card-appear { animation: fadeIn 0.25s ease forwards; }
+
+    .spinner {
+      width: 36px; height: 36px;
+      border: 3px solid #e2e8f0;
+      border-top-color: #16a34a;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .source-banner {
+      background: linear-gradient(135deg, #14532d 0%, #166534 100%);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 min-h-screen">
+
+<!-- HEADER -->
+<header class="bg-green-900 text-white shadow-lg">
+  <div class="max-w-6xl mx-auto px-4 py-5 flex items-center justify-between">
+    <div>
+      <h1 class="text-2xl font-bold tracking-tight">🥾 Rando Explorer</h1>
+      <p class="text-green-300 text-sm mt-0.5">{{ n_trails | int | string | replace(',', ' ') }} randos · exploration vectorielle</p>
+    </div>
+    <div class="text-green-400 text-xs text-right hidden sm:block">
+      <div>embeddings Gemini 3072d</div>
+      <div>similarité cosinus</div>
+    </div>
+  </div>
+</header>
+
+<!-- CONTROLS -->
+<div class="max-w-6xl mx-auto px-4 pt-8 pb-4">
+
+  <!-- Search bar -->
+  <form id="search-form" class="flex gap-2 mb-5">
+    <input
+      id="query-input"
+      type="text"
+      placeholder="Ex : vue panoramique, sentier ombragé avec enfants, montée technique crête…"
+      class="flex-1 border border-slate-200 rounded-xl px-4 py-3 text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-green-500 bg-white"
+    >
+    <button
+      type="submit"
+      class="bg-green-600 hover:bg-green-700 text-white font-semibold px-5 py-3 rounded-xl text-sm transition-colors shadow-sm"
+    >
+      Chercher
+    </button>
+  </form>
+
+  <!-- Mode buttons -->
+  <div class="flex flex-wrap gap-2">
+    <button onclick="doRandom()"
+      class="mode-btn bg-white border border-slate-200 hover:border-green-400 hover:bg-green-50 text-slate-700 font-medium px-4 py-2 rounded-lg text-sm shadow-sm flex items-center gap-2">
+      🎲 Surprise
+    </button>
+    <button onclick="doOutliers()"
+      class="mode-btn bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 text-slate-700 font-medium px-4 py-2 rounded-lg text-sm shadow-sm flex items-center gap-2">
+      🔮 Les plus uniques
+    </button>
+    <button onclick="doCentral()"
+      class="mode-btn bg-white border border-slate-200 hover:border-blue-400 hover:bg-blue-50 text-slate-700 font-medium px-4 py-2 rounded-lg text-sm shadow-sm flex items-center gap-2">
+      🎯 Les plus typiques
+    </button>
+  </div>
+</div>
+
+<!-- CONTEXT BAR -->
+<div id="context-bar" class="max-w-6xl mx-auto px-4 py-2 hidden">
+  <div class="flex items-center gap-3">
+    <button onclick="resetView()"
+      class="text-sm text-slate-500 hover:text-slate-800 flex items-center gap-1 transition-colors">
+      ← retour
+    </button>
+    <span class="text-slate-300">|</span>
+    <span id="context-text" class="text-sm text-slate-600 font-medium"></span>
+  </div>
+</div>
+
+<!-- SOURCE TRAIL (mode similaires) -->
+<div id="source-section" class="max-w-6xl mx-auto px-4 mb-4 hidden">
+  <div class="source-banner rounded-xl p-4 text-white flex gap-4 items-center shadow">
+    <img id="source-thumb" src="" alt="" class="w-16 h-16 rounded-lg object-cover flex-shrink-0 bg-green-800">
+    <div class="flex-1 min-w-0">
+      <p class="text-green-300 text-xs font-medium uppercase tracking-wide mb-1">Point de départ</p>
+      <h3 id="source-name" class="font-bold text-lg leading-tight truncate"></h3>
+      <p id="source-meta" class="text-green-300 text-sm mt-0.5"></p>
+    </div>
+    <a id="source-link" href="#" target="_blank"
+      class="text-xs bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-lg flex-shrink-0 transition-colors">
+      Voir ↗
+    </a>
+  </div>
+</div>
+
+<!-- RESULTS -->
+<main class="max-w-6xl mx-auto px-4 pb-12">
+
+  <!-- Loading -->
+  <div id="loading" class="hidden flex justify-center py-16">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- Error -->
+  <div id="error-msg" class="hidden bg-red-50 border border-red-200 text-red-700 rounded-xl px-5 py-4 text-sm"></div>
+
+  <!-- Empty state -->
+  <div id="empty-state" class="text-center py-20 text-slate-400">
+    <div class="text-5xl mb-4">🗺️</div>
+    <p class="text-lg font-medium text-slate-500">Explore tes 8 807 randos</p>
+    <p class="text-sm mt-1">Tape une recherche ou clique sur un bouton de découverte</p>
+  </div>
+
+  <!-- Grid -->
+  <div id="results-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+</main>
+
+<script>
+let HIKE_DICT = {}
+fetch('/static/hiking_dict.json').then(r => r.json()).then(d => { HIKE_DICT = d })
+
+function normalize(s) {
+  return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+}
+
+function getHighlightTerms(query) {
+  const terms = new Set()
+  normalize(query).split(/\s+/).filter(w => w.length > 2).forEach(w => {
+    terms.add(w)
+    ;(HIKE_DICT[w] || []).forEach(t => t.split(/\s+/).forEach(p => terms.add(p.toLowerCase())))
+  })
+  return [...terms]
+}
+
+function escapeHtml(s) {
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')
+}
+
+function escapeRe(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+function highlightQuery(text, terms) {
+  let s = escapeHtml(text)
+  if (!terms || !terms.length) return s
+  terms.filter(t => t.length > 2).forEach(term => {
+    const re = new RegExp(`\\b(${escapeRe(term)}s?)\\b`, 'gi')
+    s = s.replace(re, '<mark>$1</mark>')
+  })
+  return s
+}
+
+function toggleChunk(id, btn) {
+  const el = document.getElementById(id)
+  el.classList.toggle('expanded')
+  btn.textContent = el.classList.contains('expanded') ? 'réduire ↑' : 'tout voir ↓'
+}
+
+const DIFF_LABELS = {
+  easy: 'Facile', moderate: 'Modéré', hard: 'Difficile', very_hard: 'Très difficile'
+}
+const DIFF_SCORE_COLORS = {
+  easy: '#22c55e', moderate: '#f59e0b', hard: '#f97316', very_hard: '#ef4444'
+}
+
+let currentMode = null
+let currentQuery = ''
+
+// ── API helpers ──────────────────────────────────────────────────────────────
+
+async function apiFetch(url, options = {}) {
+  setLoading(true)
+  clearError()
+  try {
+    const r = await fetch(url, options)
+    const data = await r.json()
+    if (!r.ok) throw new Error(data.error || `Erreur ${r.status}`)
+    return data
+  } catch (e) {
+    showError(e.message)
+    return null
+  } finally {
+    setLoading(false)
+  }
+}
+
+// ── Actions ──────────────────────────────────────────────────────────────────
+
+document.getElementById('search-form').addEventListener('submit', async (e) => {
+  e.preventDefault()
+  const query = document.getElementById('query-input').value.trim()
+  if (!query) return
+  currentMode = 'search'
+  currentQuery = query
+  setContext(`Résultats pour « ${query} »`)
+  hideSource()
+  const data = await apiFetch('/api/search', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ query, k: 12 }),
+  })
+  if (data) renderCards(data.results, 'similarité')
+})
+
+async function doRandom() {
+  currentMode = 'random'
+  currentQuery = ''
+  hideSource()
+  const data = await apiFetch('/api/random')
+  if (!data) return
+  setContext(`Voisins de « ${data.source.name} »`)
+  showSource(data.source)
+  renderCards(data.results, 'similarité')
+}
+
+async function doOutliers() {
+  currentMode = 'outliers'
+  setContext('Les 12 randos les plus uniques dans l\'espace vectoriel')
+  hideSource()
+  const data = await apiFetch('/api/outliers?k=12')
+  if (data) renderCards(data.results, 'unicité')
+}
+
+async function doCentral() {
+  currentMode = 'central'
+  setContext('Les 12 randos les plus typiques / représentatives')
+  hideSource()
+  const data = await apiFetch('/api/central?k=12')
+  if (data) renderCards(data.results, 'typicité')
+}
+
+async function doSimilar(trailId, trailName) {
+  currentMode = 'similar'
+  setContext(`Randos similaires à « ${trailName} »`)
+  const data = await apiFetch(`/api/similar/${trailId}?k=12`)
+  if (!data) return
+  showSource(data.source)
+  renderCards(data.results, 'similarité')
+}
+
+function resetView() {
+  currentMode = null
+  hideSource()
+  hideContext()
+  document.getElementById('results-grid').innerHTML = ''
+  document.getElementById('empty-state').classList.remove('hidden')
+  document.getElementById('query-input').value = ''
+}
+
+// ── Render ───────────────────────────────────────────────────────────────────
+
+function renderCards(results, scoreLabel) {
+  const grid = document.getElementById('results-grid')
+  document.getElementById('empty-state').classList.add('hidden')
+  grid.innerHTML = ''
+
+  results.forEach((t, i) => {
+    const el = document.createElement('div')
+    el.className = 'card card-appear bg-white rounded-xl shadow-sm border border-slate-100 overflow-hidden flex flex-col'
+    el.style.animationDelay = `${i * 30}ms`
+    el.style.opacity = '0'
+
+    const thumb = t.thumb
+      ? `<img src="${t.thumb}" alt="" class="w-full h-40 object-cover" onerror="this.style.display='none'">`
+      : `<div class="w-full h-40 bg-gradient-to-br from-green-100 to-emerald-50 flex items-center justify-center text-4xl">🏔️</div>`
+
+    const diff = t.difficulty || 'moderate'
+    const diffLabel = DIFF_LABELS[diff] || diff
+    const diffClass = `diff-${diff}`
+
+    const location = [t.place, t.state, t.country].filter(Boolean).join(', ')
+    const stats = [
+      t.dist_km ? `${t.dist_km} km` : null,
+      t.slope_m ? `${t.slope_m} m D+` : null,
+      t.duration_h_est ? `~${t.duration_h_est.toFixed(1)} h` : null,
+    ].filter(Boolean).join(' · ')
+
+    const rating = t.rating
+      ? `<span class="text-amber-500">★</span> ${t.rating.toFixed(1)} <span class="text-slate-400">(${t.n_ratings})</span>`
+      : ''
+
+    const scoreBar = t.score !== undefined ? `
+      <div class="px-4 pb-1">
+        <div class="flex items-center gap-2 text-xs text-slate-400 mb-1">
+          <span>${scoreLabel}</span>
+          <span class="ml-auto font-mono">${(t.score * 100).toFixed(0)}%</span>
+        </div>
+        <div class="score-bar">
+          <div class="score-fill bg-green-500" style="width: ${(t.score * 100).toFixed(0)}%"></div>
+        </div>
+      </div>
+    ` : ''
+
+    const chunkId = `chunk-${t.id}`
+    const _terms = getHighlightTerms(currentQuery)
+    const chunkBlock = t.best_chunk ? (() => {
+      const paras = t.best_chunk.paragraphs
+        .map(p => `<p class="chunk-para">${highlightQuery(p, _terms)}</p>`)
+        .join('')
+      const hasMore = t.best_chunk.paragraphs.length > 1 ||
+        t.best_chunk.paragraphs[0]?.length > 200
+      return `
+      <div class="px-4 pb-1">
+        <div class="flex items-center gap-1 text-xs text-green-700 font-medium mb-1">
+          <span>💡 Passage correspondant</span>
+          <span class="text-slate-300 ml-1">·</span>
+          <span class="text-slate-400">${t.best_chunk.source}</span>
+          <span class="ml-auto text-slate-400 font-mono">${(t.best_chunk.score * 100).toFixed(0)}%</span>
+        </div>
+        <div id="${chunkId}" class="chunk-wrap">${paras}</div>
+        ${hasMore ? `<button onclick="toggleChunk('${chunkId}', this)"
+          class="text-xs text-green-600 hover:text-green-800 mt-1 transition-colors">
+          tout voir ↓
+        </button>` : ''}
+      </div>`
+    })() : ''
+
+    el.innerHTML = `
+      ${thumb}
+      <div class="p-4 flex-1 flex flex-col gap-2">
+        <div class="flex items-start justify-between gap-2">
+          <h3 class="font-semibold text-slate-800 text-sm leading-snug line-clamp-2 flex-1">${t.name}</h3>
+          <span class="text-xs font-medium px-2 py-0.5 rounded-full flex-shrink-0 ${diffClass}">${diffLabel}</span>
+        </div>
+        ${location ? `<p class="text-xs text-slate-400 truncate">${location}</p>` : ''}
+        <p class="text-xs text-slate-600">${stats}</p>
+        ${rating ? `<p class="text-xs">${rating}</p>` : ''}
+      </div>
+      ${scoreBar}
+      ${chunkBlock}
+      <div class="px-4 pb-4 flex gap-2 mt-1">
+        <button
+          onclick="doSimilar(${t.id}, ${JSON.stringify(t.name)})"
+          class="flex-1 text-xs bg-green-50 hover:bg-green-100 text-green-700 font-medium py-2 px-3 rounded-lg transition-colors"
+        >
+          Voir similaires
+        </button>
+        <a href="${t.url}" target="_blank"
+          class="text-xs bg-slate-50 hover:bg-slate-100 text-slate-600 font-medium py-2 px-3 rounded-lg transition-colors">
+          ↗
+        </a>
+      </div>
+    `
+    grid.appendChild(el)
+  })
+}
+
+// ── UI state helpers ─────────────────────────────────────────────────────────
+
+function setLoading(on) {
+  document.getElementById('loading').classList.toggle('hidden', !on)
+  if (on) {
+    document.getElementById('results-grid').innerHTML = ''
+    document.getElementById('empty-state').classList.add('hidden')
+  }
+}
+
+function clearError() {
+  const el = document.getElementById('error-msg')
+  el.classList.add('hidden')
+  el.textContent = ''
+}
+
+function showError(msg) {
+  const el = document.getElementById('error-msg')
+  el.textContent = msg
+  el.classList.remove('hidden')
+  document.getElementById('empty-state').classList.add('hidden')
+}
+
+function setContext(text) {
+  document.getElementById('context-text').textContent = text
+  document.getElementById('context-bar').classList.remove('hidden')
+}
+
+function hideContext() {
+  document.getElementById('context-bar').classList.add('hidden')
+}
+
+function showSource(t) {
+  document.getElementById('source-thumb').src = t.thumb || ''
+  document.getElementById('source-name').textContent = t.name
+  const loc = [t.place, t.country].filter(Boolean).join(', ')
+  const stats = [t.dist_km && `${t.dist_km} km`, t.slope_m && `${t.slope_m} m D+`].filter(Boolean).join(' · ')
+  document.getElementById('source-meta').textContent = [loc, stats].filter(Boolean).join(' — ')
+  document.getElementById('source-link').href = t.url
+  document.getElementById('source-section').classList.remove('hidden')
+}
+
+function hideSource() {
+  document.getElementById('source-section').classList.add('hidden')
+}
+</script>
+</body>
+</html>

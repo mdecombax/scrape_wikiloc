@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+lxml
+google-cloud-aiplatform>=1.71
+numpy
+flask
+gunicorn
+google-cloud-storage
+google-auth

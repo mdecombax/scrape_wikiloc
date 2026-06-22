@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Randonnées Mexique · Wikiloc</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <style>
+    html, body { margin: 0; height: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    #map { height: 100%; width: 100%; }
+    .panel {
+      position: absolute; top: 12px; left: 12px; z-index: 1000;
+      background: rgba(255,255,255,0.95); padding: 12px 14px; border-radius: 10px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.2); max-width: 280px;
+    }
+    .panel h1 { font-size: 16px; margin: 0 0 4px; }
+    .panel p { font-size: 12px; margin: 0 0 8px; color: #444; }
+    .panel label { font-size: 12px; display: block; margin-top: 6px; color: #333; }
+    .panel input[type=range] { width: 100%; }
+    .panel .count { font-weight: 600; color: #1a7f37; }
+    .popup-card { width: 220px; }
+    .popup-card img { width: 100%; height: 120px; object-fit: cover; border-radius: 6px; }
+    .popup-card h3 { font-size: 14px; margin: 6px 0 4px; }
+    .popup-card .meta { font-size: 12px; color: #555; line-height: 1.5; }
+    .popup-card a { display: inline-block; margin-top: 6px; font-size: 12px; color: #0066cc; }
+    .stars { color: #f5a623; }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h1>🥾 Randonnées Mexique</h1>
+    <p><span class="count" id="count">…</span> traces Wikiloc affichées</p>
+    <label>Note minimale : <span id="ratingVal">0</span>★</label>
+    <input type="range" id="ratingFilter" min="0" max="5" step="0.5" value="0" />
+    <label>Distance min (km) : <span id="distVal">5</span></label>
+    <input type="range" id="distFilter" min="5" max="50" step="1" value="5" />
+  </div>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="data.js"></script>
+  <script>
+    const map = L.map('map').setView([23.5, -102], 5);
+    const baseLayers = {
+      'Topo (OpenTopoMap)': L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', {
+        attribution: '© OpenTopoMap (CC-BY-SA)', maxZoom: 17
+      }),
+      'Topo (Esri)': L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}', {
+        attribution: '© Esri', maxZoom: 19
+      }),
+      'Relief (Esri)': L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}', {
+        attribution: '© Esri', maxZoom: 13
+      }),
+      'Satellite (Esri)': L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+        attribution: '© Esri', maxZoom: 19
+      }),
+      'Plan (CARTO)': L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+        attribution: '© OpenStreetMap © CARTO', subdomains: 'abcd', maxZoom: 20
+      })
+    };
+    baseLayers['Topo (OpenTopoMap)'].addTo(map);
+    L.control.layers(baseLayers, null, { position: 'topright' }).addTo(map);
+
+    const cluster = L.markerClusterGroup({ chunkedLoading: true, maxClusterRadius: 50 });
+    const stars = r => '★'.repeat(Math.round(r)) + '☆'.repeat(5 - Math.round(r));
+    const parseDist = s => parseFloat(String(s).replace(',', '.')) || 0;
+
+    const markers = RANDOS.map(r => {
+      const m = L.marker([r.lat, r.lon]);
+      const html = `<div class="popup-card">
+        <h3>${r.name}</h3>
+        <div class="meta">
+          📍 ${r.near || '—'}<br>
+          📏 ${r.dist} km · ⛰️ ${r.slope} m D+<br>
+          <span class="stars">${stars(r.rating)}</span> ${r.rating} (${r.nr})<br>
+          👤 ${r.author || '—'}
+        </div>
+        <a href="${r.url}" target="_blank">Voir sur Wikiloc →</a>
+      </div>`;
+      m.bindPopup(html);
+      m._rating = r.rating || 0;
+      m._dist = parseDist(r.dist);
+      return m;
+    });
+
+    const ratingFilter = document.getElementById('ratingFilter');
+    const distFilter = document.getElementById('distFilter');
+    const countEl = document.getElementById('count');
+
+    function refresh() {
+      const minR = parseFloat(ratingFilter.value);
+      const minD = parseFloat(distFilter.value);
+      document.getElementById('ratingVal').textContent = minR;
+      document.getElementById('distVal').textContent = minD;
+      cluster.clearLayers();
+      const shown = markers.filter(m => m._rating >= minR && m._dist >= minD);
+      cluster.addLayers(shown);
+      countEl.textContent = shown.length.toLocaleString('fr-FR');
+    }
+
+    ratingFilter.addEventListener('input', refresh);
+    distFilter.addEventListener('input', refresh);
+    map.addLayer(cluster);
+    refresh();
+  </script>
+</body>
+</html>

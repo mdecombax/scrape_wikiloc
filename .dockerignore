@@ -1,0 +1,20 @@
+# Les artefacts de données viennent de GCS au runtime, pas dans l'image.
+*.jsonl
+*.npy
+*.json
+!static/hiking_dict.json
+
+# Secrets et environnement local
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Divers
+.git/
+.gitignore
+*.md
+infra/
